@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Recipe App</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="settings.css">
+</head>
+
+<body>
+
+    <header class="container">
+        <button onclick="location.href='../dashboard/dashboard.html'" class="btn-secondary">← Back to Dashboard</button>
+        <h1>Personal Settings</h1>
+    </header>
+
+    <main class="container">
+        <div class="settings-card">
+            <div class="setting-item">
+                <label for="delayRange">Voice Narration Delay (Seconds)</label>
+                <div class="range-group">
+                    <input type="range" id="delayRange" min="1" max="10" step="1">
+                    <span id="delayValue">3</span>s
+                </div>
+                <small>How long to wait between reading each instruction.</small>
+            </div>
+
+            <hr>
+
+            <div class="setting-item">
+                <label>Display Mode</label>
+                <div class="toggle-group">
+                    <span>Light</span>
+                    <label class="switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span>Dark</span>
+                </div>
+
+            </div>
+
+            <section class="settings-group">
+                <h3>Text Size</h3>
+                <div class="text-size-selector">
+                    <label class="size-option">
+                        <input type="radio" name="textSize" value="small">
+                        <span class="size-card">A<span>Small</span></span>
+                    </label>
+                    <label class="size-option">
+                        <input type="radio" name="textSize" value="medium" checked>
+                        <span class="size-card">A<span>Medium</span></span>
+                    </label>
+                    <label class="size-option">
+                        <input type="radio" name="textSize" value="large">
+                        <span class="size-card">A<span>Large</span></span>
+                    </label>
+                </div>
+            </section>
+
+            <button id="saveSettingsBtn" class="save-btn">SAVE PREFERENCES</button>
+        </div>
+        <!--  -->
+      <div id="toast" class="toast-notification">Settings Saved! ✨</div>
+    </main>
+
+    <script src="../../js/storage.js"></script>
+    <script src="settings.js"></script>
+</body>
+
+</html>

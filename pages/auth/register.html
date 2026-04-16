@@ -1,0 +1,38 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Recipe App</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            <h1>Create Account</h1>
+            <p>Join our cooking community!</p>
+            
+            <form id="registerForm">
+                <input type="text" id="regUsername" placeholder="Username" required>
+                <input type="email" id="regEmail" placeholder="Email Address" required>
+                <input type="password" id="regPassword" placeholder="Password" required>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                
+                <button type="submit" class="btn-primary" style="width: 100%;">Register</button>
+            </form>
+            
+            <p class="auth-footer" style="margin-top: 25px; font-size: 0.9rem; opacity: 0.8; text-align: center;">
+                Do you already have an account? 
+                <a href="../../index.html" style="color: #ff6b6b; font-weight: bold; text-decoration: none;">Login here</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="../../js/storage.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>

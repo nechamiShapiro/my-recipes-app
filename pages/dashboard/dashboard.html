@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - My Recipes</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="container header-flex">
+            <h1>My Recipes</h1>
+            <nav>
+                <button onclick="location.href='../settings/srttings.html'" class="btn-secondary">⚙️Settings</button>
+                <button id="logoutBtn">⬅️Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+            <button id="addRecipeBtn">+ Add Recipe</button>
+        </div>
+
+        <div id="recipeGrid" class="recipe-grid">
+            </div>
+    </main>
+
+<div id="recipeModal" class="modal">
+        <div class="modal-content">
+            <h3>Add New Recipe</h3>
+            
+            <input type="text" id="newTitle" placeholder="Recipe Title (e.g., Grandmas Pizza)">
+
+            <div style="display: flex; gap: 10px; margin-bottom: 5px;">
+                <input type="text" id="newTime" placeholder="Time (e.g., 20 mins)" style="flex: 1;">
+                
+                <select id="newDifficulty" style="flex: 1; padding: 10px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 15px; background: white; color: #333;">
+                    <option value="" disabled selected>Difficulty</option>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+
+            <textarea id="newIngredients" placeholder="Ingredients (put each on a new line)"></textarea>
+            <textarea id="newSteps" placeholder="Preparation Steps (put each on a new line)"></textarea>
+
+            <div class="modal-actions" style="display: flex; gap: 10px;">
+                <button id="saveRecipeBtn" style="flex: 2;">SAVE RECIPE</button>
+                <button id="closeModalBtn" class="btn-secondary" style="flex: 1;">CANCEL</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/storage.js"></script>
+    <script src=".js"></script>
+</body>
+</html>

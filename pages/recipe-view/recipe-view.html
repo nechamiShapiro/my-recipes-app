@@ -1,0 +1,109 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Mode - Recipe App</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="recipe-view.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="container">
+        <button onclick="location.href='../dashboard/dashboard.html'" class="btn-secondary">← Back</button>
+        <h1 id="recipeTitle">Recipe Name</h1>
+      
+    </header>
+    <br>
+
+    <main class="container">
+        <section class="ingredients-section">
+            <h3>Ingredients</h3>
+            <ul id="ingredientsList"></ul>
+        </section>
+
+        <hr>
+
+        <section class="steps-section">
+            <h3>Preparation Steps</h3>
+            <div id="stepsContainer"></div>
+        </section>
+
+        <div class="voice-controls">
+            <button id="startVoiceBtn">🔊 START NARRATION</button>
+            <button id="stopVoiceBtn" class="btn-secondary">STOP</button>
+            <button id="openEditModalBtn" class="btn-secondary">🖋️Edit Recipe</button>
+        </div>
+
+        <!-- <div id="editModal" class="modal">
+            <div class="modal-content">
+                <h3>Edit Recipe</h3>
+                <input type="text" id="editTitle" placeholder="Recipe Title">
+                <div style="display: flex; gap: 10px; margin-bottom: 5px;">
+                    <input type="text" id="editTime" placeholder="Time (e.g. 20 mins)" style="flex: 1;">
+                    <select id="editDifficulty" style="flex: 1; padding: 10px; border-radius: 8px;">
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+                <textarea id="editIngredients" placeholder="Ingredients (one per line)" style="height: 100px;"></textarea>
+                <textarea id="editSteps" placeholder="Steps (one per line)" style="height: 100px;"></textarea>
+                <div class="modal-actions">
+                    <button id="saveChangesBtn" class="btn-primary">Save Changes</button>
+                    <button id="closeEditModalBtn" class="btn-secondary">Cancel</button>
+                </div>
+            </div>
+        </div> -->
+
+        <div id="editModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header-container">
+            <h3><i class="fa-solid fa-pen-to-square"></i> עריכת מתכון</h3>
+        </div>
+
+        <div class="input-group">
+            <label><i class="fa-solid fa-utensils"></i> שם המתכון</label>
+            <input type="text" id="editTitle" placeholder="שם המנה...">
+        </div>
+
+        <div class="input-row">
+            <div class="input-group">
+                <label><i class="fa-regular fa-clock"></i> זמן הכנה</label>
+                <input type="text" id="editTime" placeholder="למשל: 20 דקות">
+            </div>
+            <div class="input-group">
+                <label><i class="fa-solid fa-gauge-high"></i> רמת קושי</label>
+                <select id="editDifficulty">
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label><i class="fa-solid fa-basket-shopping"></i> מצרכים (אחד בשורה)</label>
+            <textarea id="editIngredients" placeholder="רשום כל מצרך בשורה חדשה..."></textarea>
+        </div>
+
+        <div class="input-group">
+            <label><i class="fa-solid fa-fire-burner"></i> שלבי הכנה (אחד בשורה)</label>
+            <textarea id="editSteps" placeholder="רשום כל שלב בשורה חדשה..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+            <button id="saveChangesBtn" class="btn-save-modern"><i class="fa-solid fa-check"></i> שמור שינויים</button>
+            <button id="closeEditModalBtn" class="btn-cancel-modern">ביטול</button>
+        </div>
+    </div>
+</div>
+    </main>
+
+    <script src="../../js/storage.js"></script>
+    <script src="recipe-view.js"></script>
+</body>
+</html>
